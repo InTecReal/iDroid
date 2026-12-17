@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: InTecReal <189434231+InTecReal@users.noreply.github.com>
 Date: Thu, 17 Dec 2026 19:30:00 +0100
-Subject: [PATCH] bundle: accept setAlphaTestReferenceValue: on render encoder
+Subject: [PATCH] bundle: accept setAlphaTestReferenceValue selector
 
 OpenGL ES-on-Metal apps (such as Geometry Dash) call the private
 -[MTLRenderCommandEncoderSPI setAlphaTestReferenceValue:] selector.
